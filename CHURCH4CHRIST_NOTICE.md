@@ -78,3 +78,10 @@ prominent offer to remote users, is insufficient.
 - Updated Help-link configuration to preserve Canvas's effective default links
   while explicitly clearing any effective featured link before adding the
   featured Church4Christ Corresponding Source entry.
+
+### 2026-12-29 — README and security policy
+
+- Rearranged `README.md` in the layout shared by the EquipWorks projects. The
+  upstream description, wiki links, and installation links remain.
+- Added a section to `SECURITY.md` for problems in the Church4Christ changes.
+  Instructure's own policy remains below it, for problems in Canvas itself.
